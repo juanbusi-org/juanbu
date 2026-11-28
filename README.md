@@ -1,8 +1,10 @@
-# 卷不死
+# 卷不死 (juanbu.si)
+
+官方网站：[juanbu.si](https://juanbu.si)（查看渠道与价格、客户端直接下载与网页版登录）
 
 卷不死桌面客户端的安装包。这里只放发布的安装包和更新信息，不放源代码。
 
-在 [Releases](https://github.com/juanbusi-org/juanbu/releases/latest) 下载最新版本：
+在官网 [juanbu.si](https://juanbu.si) 或 [Releases](https://github.com/juanbusi-org/juanbu/releases/latest) 下载最新版本：
 
 | 系统 | 文件 |
 | --- | --- |
